@@ -11,6 +11,7 @@ The table below is a (probably not comprehensive) list of the different methods 
 | Pottasch method | [Pottasch (1963)](https://ui.adsabs.harvard.edu/#abs/1963ApJ...137..945P/abstract) | | |
 | EM loci method | see [Veck et al. (1984)](https://academic-oup-com.ezproxy.rice.edu/mnras/article/210/2/443/951224) | Find loci of curves defined by ratio of intensity to contribution function; these are upper limits for DEM | |
 | A. Leonard Python method | [Leonard and Morgan (2014)](https://arxiv.org/pdf/1412.6483.pdf) | In Python | https://github.com/SolarDrew/CoronaTemps |
+| DeepEM | [Wright et al. (2019)](http://helioml.org/04/Differential_Emission_Measurements.html) | NN trained on sparse basis pursuit with PyTorch | https://github.com/PaulJWright/DeepEM |
 
 
 Also see [Aschwanden et al. (2015)](https://link.springer.com/article/10.1007/s11207-015-0790-0) for a comparison of many of these methods as well as section 7 of [Del Zanna and Mason (2018)](https://doi.org/10.1007/s41116-018-0015-3) for a brief overview of some methods.
