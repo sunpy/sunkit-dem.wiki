@@ -13,5 +13,3 @@ The table below is a (probably not comprehensive) list of the different methods 
 | A. Leonard Python method | [Leonard and Morgan (2014)](https://arxiv.org/pdf/1412.6483.pdf) | In Python | https://github.com/SolarDrew/CoronaTemps |
 | DeepEM | [Wright et al. (2019)](http://helioml.org/04/Differential_Emission_Measurements.html) | NN trained on sparse basis pursuit with PyTorch | https://github.com/PaulJWright/DeepEM |
 
-
-Also see [Aschwanden et al. (2015)](https://link.springer.com/article/10.1007/s11207-015-0790-0) for a comparison of many of these methods as well as section 7 of [Del Zanna and Mason (2018)](https://doi.org/10.1007/s41116-018-0015-3) for a brief overview of some methods.
